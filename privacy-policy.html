@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAEU Audit — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .lang-switch button {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    h1 { margin: 0; font-size: 26px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 8px 0 24px; }
+    h2 { font-size: 18px; margin-top: 28px; margin-bottom: 10px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    p, li { color: #1e293b; font-size: 15px; }
+    ul { padding-left: 20px; }
+    .notice {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 14px;
+      color: #1e3a8a;
+    }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="card">
+      <div class="topbar">
+        <h1 data-lang="en">NAEU Audit Privacy Policy</h1>
+        <h1 data-lang="zh">NAEU Audit 隐私政策</h1>
+        <div class="lang-switch">
+          <button id="btn-en" class="active" type="button" onclick="setLang('en')">English</button>
+          <button id="btn-zh" type="button" onclick="setLang('zh')">简体中文</button>
+        </div>
+      </div>
+
+      <!-- English Version -->
+      <section data-lang="en">
+        <p class="meta">Effective Date: 2026-12-02 &middot; Operator: Middol (Shanghai Middol Technology Co., Ltd.)</p>
+        <p>
+          <strong>NAEU Audit</strong> is an enterprise mobile quality audit application intended for authorized employees
+          and plant audit personnel. This Privacy Policy explains what information the application collects, how it is
+          used, how it is protected, and how users can request assistance or account deletion.
+        </p>
+
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li><strong>Account &amp; Authentication Information:</strong> Corporate email address, user identifier, tenant identifier, and authentication tokens (including corporate Single Sign-On sessions) provided by your organization administrator.</li>
+          <li><strong>Audit Content &amp; Attachments:</strong> Audit checklist responses, scores, finding descriptions, handwritten signatures, and photos or annotated images that you voluntarily capture or upload as audit evidence.</li>
+          <li><strong>App Preferences:</strong> Selected display language and local session state stored on your device.</li>
+        </ul>
+
+        <h2>2. Device Permissions</h2>
+        <ul>
+          <li><strong>Camera:</strong> Requested only when you scan an audit QR code or take a photo as evidence for an audit finding.</li>
+          <li><strong>Photo Library:</strong> Requested only when you choose existing photos to attach to an audit finding or save annotated audit images.</li>
+        </ul>
+        <p>You can revoke these permissions at any time in iOS Settings. NAEU Audit does not access your location, contacts, microphone, or advertising identifier (IDFA).</p>
+
+        <h2>3. How We Use Information</h2>
+        <ul>
+          <li>Authenticate authorized users and maintain secure sessions with your organization's audit server.</li>
+          <li>Record, submit, review, and archive quality audit tasks and corrective findings.</li>
+          <li>Provide technical troubleshooting and ensure system reliability and security.</li>
+        </ul>
+
+        <h2>4. Tracking, Advertising &amp; Third-Party Sharing</h2>
+        <p>
+          NAEU Audit does <strong>not</strong> display advertisements, does <strong>not</strong> collect IDFA, does
+          <strong>not</strong> track users across third-party apps or websites, and does <strong>not</strong> sell
+          personal data. Data is transmitted over HTTPS solely to your organization's designated audit backend server.
+        </p>
+
+        <h2>5. Data Retention &amp; Security</h2>
+        <p>
+          All network communication is encrypted via HTTPS/TLS. Authentication tokens are stored within the iOS
+          application sandbox and cleared upon sign-out. Audit records are retained in accordance with your
+          organization's corporate quality and compliance policies.
+        </p>
+
+        <h2>6. Account Management &amp; Deletion Requests</h2>
+        <p>
+          NAEU Audit does not offer public self-registration. User accounts are provisioned and managed by your
+          organization's IT administrator. To deactivate your account or request deletion of your personal data, please
+          contact your organization administrator or email us at <strong>maoyongchun@middo.com</strong>. Requests
+          are processed in accordance with applicable enterprise policies and data protection regulations (including GDPR).
+        </p>
+
+        <h2>7. Contact Us</h2>
+        <div class="notice">
+          If you have any questions about this Privacy Policy or your data rights, please contact:<br />
+          Email: <strong>maoyongchun@middo.com</strong><br />
+          Organization: <strong>Middol (Shanghai Middol Technology Co., Ltd.)</strong>
+        </div>
+      </section>
+
+      <!-- Chinese Version -->
+      <section data-lang="zh">
+        <p class="meta">生效日期：2026-12-02 &middot; 运营主体：上海米道科技公司（Middol）</p>
+        <p>
+          <strong>NAEU Audit</strong> 是一款面向授权企业员工及工厂质量审计人员的移动审计应用。本隐私政策说明本应用收集的信息范围、使用方式、安全保护措施以及用户的账号与数据权利。
+        </p>
+
+        <h2>1. 我们收集的信息</h2>
+        <ul>
+          <li><strong>账号与认证信息：</strong>由企业管理员分配的邮箱地址、用户 ID、租户 ID 以及登录会话令牌（含企业单点登录 SSO 认证会话）。</li>
+          <li><strong>审计业务内容与附件：</strong>您在执行审计过程中主动填写的检查项结果、评分、问题发现描述、手写签名，以及主动拍摄或选取上传的审计证据图片。</li>
+          <li><strong>应用偏好设置：</strong>仅保存在本机沙箱中的界面语言偏好和登录状态。</li>
+        </ul>
+
+        <h2>2. 设备权限说明</h2>
+        <ul>
+          <li><strong>相机权限：</strong>仅在您主动使用“扫码审计”或为审计问题“拍照上传”时申请。</li>
+          <li><strong>相册权限：</strong>仅在您主动从相册选择照片作为审计附件，或保存涂鸦标注后的审计图片时申请。</li>
+        </ul>
+        <p>您可随时在 iOS 系统“设置”中关闭上述权限。本应用不申请定位、通讯录、麦克风权限，也不采集广告标识符（IDFA）。</p>
+
+        <h2>3. 信息的使用方式</h2>
+        <ul>
+          <li>验证授权用户身份并维持与企业审计服务器的安全会话。</li>
+          <li>记录、提交、复核与归档质量审计任务及问题整改记录。</li>
+          <li>保障系统安全稳定运行与必要的技术支持排查。</li>
+        </ul>
+
+        <h2>4. 广告追踪与第三方共享</h2>
+        <p>
+          本应用<strong>不包含任何广告</strong>，<strong>不采集 IDFA</strong>，<strong>不进行跨应用或跨网站追踪</strong>，亦<strong>不会出售用户数据</strong>。所有业务数据仅通过 HTTPS 加密传输至企业指定的审计服务端。
+        </p>
+
+        <h2>5. 数据安全与保留期限</h2>
+        <p>
+          应用全部接口采用 HTTPS/TLS 加密传输，会话令牌存放于 iOS 应用沙箱中并在退出登录时清除。审计记录及附件依据所属企业质量管理与合规制度进行保存。
+        </p>
+
+        <h2>6. 账号管理与删除申请</h2>
+        <p>
+          本应用不面向公众开放自助注册，所有账号均由企业 IT 管理员统一开通与维护。如需停用账号或申请删除相关个人数据，请联系所属企业管理员或发送邮件至 <strong>maoyongchun@middo.com</strong>，我们将在核验身份后依适用法规（含 GDPR）与企业制度及时处理。
+        </p>
+
+        <h2>7. 联系我们</h2>
+        <div class="notice">
+          如对本隐私政策或数据保护有任何疑问，请联系：<br />
+          邮箱：<strong>maoyongchun@middo.com</strong><br />
+          组织：<strong>上海米道科技公司（Middol）</strong>
+        </div>
+      </section>
+    </article>
+  </main>
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('zh', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    }
+  </script>
+</body>
+</html>
